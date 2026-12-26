@@ -1,0 +1,8 @@
+.venv/
+*.log
+fix.py
+sheet.py
+check_blender.py
+dl.py
+rendu3d.png
+__pycache__/
