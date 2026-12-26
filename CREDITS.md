@@ -315,3 +315,115 @@
 | CE9 | Original: Gouvernement français Vector:  Roulex 45 | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_CE9.svg) |
 | EB10 | Kilyann Le Hen | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_EB10.svg) |
 | EB20 | Kilyann Le Hen | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_EB20.svg) |
+| M1 | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M1.svg) |
+| M1 (4,5 km) | มองโกเลีย๔๔ | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M1_(4,5_km).svg) |
+| M10a | Chabe01 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M10a.svg) |
+| M10b | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M10b.svg) |
+| M10c | Roulex 45 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M10c.svg) |
+| M10c-2 | Roulex 45 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M10c-2.svg) |
+| M10c-3 | Roulex 45 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M10c-3.svg) |
+| M10z | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M10z.svg) |
+| M11a | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M11a.svg) |
+| M11b1 | Roulex 45 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M11b1.svg) |
+| M11b2 | Roulex 45 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M11b2.svg) |
+| M11c1 | Roulex 45 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M11c1.svg) |
+| M11c2 | Roulex 45 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M11c2.svg) |
+| M12D | Mathgb, Tanguy Ortolo, Chabe01, Caboulot, Nclm | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M12D.svg) |
+| M12F | Mathgb, Tanguy Ortolo, Chabe01, Caboulot, Nclm | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M12F.svg) |
+| M12FD | Mathgb, Tanguy Ortolo, Chabe01, Caboulot, Nclm | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M12FD.svg) |
+| M12G | Mathgb, Tanguy Ortolo, Chabe01, Caboulot, Nclm | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M12G.svg) |
+| M12GD | Mathgb, Tanguy Ortolo, Chabe01, Caboulot, Nclm | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M12GD.svg) |
+| M12GF | Mathgb, Tanguy Ortolo, Chabe01, Caboulot, Nclm | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M12GF.svg) |
+| M12GFD | Mathgb, Tanguy Ortolo, Chabe01, Caboulot, Nclm | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M12GFD.svg) |
+| M1a | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M1a.svg) |
+| M2 | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M2.svg) |
+| M2 (15 km) | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M2_(15_km).svg) |
+| M2 (1500 m) | Pyrog | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M2_(1500_m).svg) |
+| M3a1 | Government of France | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M3a1.svg) |
+| M3a2 | Government of France | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M3a2.svg) |
+| M3b3 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M3b3.svg) |
+| M3b4 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M3b4.svg) |
+| M3d | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M3d.svg) |
+| M4a | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4a.svg) |
+| M4b | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4b.svg) |
+| M4c | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4c.svg) |
+| M4c interfile | Chabe01 | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4c_interfile.svg) |
+| M4d1 | Paris 16 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4d1.svg) |
+| M4d2 | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4d2.svg) |
+| M4e | มองโกเลีย๔๔ | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4e.svg) |
+| M4e vehicules lents | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4e_vehicules_lents.svg) |
+| M4f | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4f.svg) |
+| M4f (3.5 t) | Pyrog | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4f_(3.5_t).svg) |
+| M4g | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4g.svg) |
+| M4h | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4h.svg) |
+| M4i | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4i.svg) |
+| M4j | Roulex 45 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4j.svg) |
+| M4k | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4k.svg) |
+| M4l | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4l.svg) |
+| M4m | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4m.svg) |
+| M4n | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4n.svg) |
+| M4p | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4p.svg) |
+| M4q | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4q.svg) |
+| M4r | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4r.svg) |
+| M4s | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4s.svg) |
+| M4t | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4t.svg) |
+| M4u | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4u.svg) |
+| M4v | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4v.svg) |
+| M4w | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4w.svg) |
+| M4x | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4x.svg) |
+| M4y | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4y.svg) |
+| M4z | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M4z.svg) |
+| M5 | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M5.svg) |
+| M6a | Paris 16 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6a.svg) |
+| M6b debut mois | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6b_debut_mois.svg) |
+| M6b fin mois | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6b_fin_mois.svg) |
+| M6c | Roulex 45 | CC BY-SA 3.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6c.svg) |
+| M6c-2 | Roulex 45 | CC BY-SA 3.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6c-2.svg) |
+| M6d1 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6d1.svg) |
+| M6d2 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6d2.svg) |
+| M6e | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6e.svg) |
+| M6f1 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6f1.svg) |
+| M6f2 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6f2.svg) |
+| M6f3 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6f3.svg) |
+| M6g | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6g.svg) |
+| M6h | Chabe01 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6h.svg) |
+| M6i | Paris 16 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6i.svg) |
+| M6j | Chabe01 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6j.svg) |
+| M6k1 | Chabe01 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6k1.svg) |
+| M6k2 | Chabe01 self-made from source above | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M6k2.svg) |
+| M7 | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M7.svg) |
+| M8a | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M8a.svg) |
+| M8a bis | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M8a_bis.svg) |
+| M8b | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M8b.svg) |
+| M8c | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M8c.svg) |
+| M8c bis | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M8c_bis.svg) |
+| M8d | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M8d.svg) |
+| M8e | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M8e.svg) |
+| M8f | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M8f.svg) |
+| M8f bis | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M8f_bis.svg) |
+| M9a | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9a.svg) |
+| M9b | Government of France | Public domain | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9b.svg) |
+| M9c | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9c.svg) |
+| M9d | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9d.svg) |
+| M9e | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9e.svg) |
+| M9f | Mathgb | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9f.svg) |
+| M9g | Xfigpower | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9g.svg) |
+| M9j1 | Roulex 45 | CC BY-SA 3.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9j1.svg) |
+| M9j2 | Roulex 45 | CC BY-SA 3.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9j2.svg) |
+| M9k1 | Xfigpower | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9k1.svg) |
+| M9k2 | Xfigpower | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9k2.svg) |
+| M9l | Xfigpower | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9l.svg) |
+| M9v1 | Roulex 45 | CC BY-SA 3.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9v1.svg) |
+| M9v2 | Roulex 45 | CC BY-SA 3.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9v2.svg) |
+| M9v3 | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9v3.svg) |
+| M9v4 | Chabe01 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9v4.svg) |
+| M9z (SAUF SERVICE) | Giacgiac21 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9z_(SAUF_SERVICE).svg) |
+| M9z Signal Automatique | Marcel Roblin | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9z_Signal_Automatique.svg) |
+| M9z-1 | Paris 16 | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9z-1.svg) |
+| M9z-2 | Pyrog | CC BY-SA 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9z-2.svg) |
+| M9z-3 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9z-3.svg) |
+| M9z-4 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9z-4.svg) |
+| M9z-5 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9z-5.svg) |
+| M9z-6 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9z-6.svg) |
+| M9z-7 | มองโกเลีย๔๔ | CC BY 4.0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9z-7.svg) |
+| M9z-8 | มองโกเลีย๔๔ | CC0 | [fichier](https://commons.wikimedia.org/wiki/File:France_road_sign_M9z-8.svg) |
