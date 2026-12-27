@@ -40,6 +40,6 @@ Réutilisation commerciale possible, à condition de citer les auteurs et, pour 
 - Il ne couvre pas toute la signalisation française (pas les panneaux de direction des séries D et E ; les marquages sont des représentations simplifiées).
 - Les panneaux d'agglomération (EB10, EB20) portent le nom d'exemple du fichier d'origine.
 
-Autres packs : [rue](https://github.com/Open3DWorld/rue-francaise), [transports](https://github.com/Open3DWorld/transports-france), [végétation](https://github.com/Open3DWorld/vegetation-sud).
+Autres packs : [voitures](https://github.com/Open3DWorld/voitures-france), [rue](https://github.com/Open3DWorld/rue-francaise), [transports](https://github.com/Open3DWorld/transports-france), [végétation](https://github.com/Open3DWorld/vegetation-sud).
 
 Un projet [OpenWorld France](https://openworldfrance.fr).
